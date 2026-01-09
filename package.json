@@ -6,7 +6,7 @@
   "keywords": [],
   "dependencies": {
     "amdefine": "0.1.0",
-    "aws-sdk": "2.1.17",
+    "aws-sdk": "2.1693.0",
     "barrels": "1.4.0",
     "bcrypt": "0.8.0",
     "bluebird": "2.9.14",
